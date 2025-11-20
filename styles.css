@@ -1,0 +1,367 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f8f9ff 0%, #eef2ff 100%);
+        }
+
+        header {
+            background: linear-gradient(120deg, #2c3e50 0%, #1a1a2e 100%);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.3);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: opacity 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .section {
+            margin: 4rem 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: #2c3e50;
+            font-weight: 700;
+        }
+
+        /* Блок применения нейросетей - во всю ширину */
+        .applications-full-width {
+            background: linear-gradient(120deg, #8a9bff 0%, #a07cff 100%);
+            color: white;
+            padding: 4rem 2rem;
+            margin: 4rem 0;
+        }
+
+        .applications-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .applications-content h2 {
+            font-size: 2.8rem;
+            margin-bottom: 3rem;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        /* Применение нейросетей - плитки */
+        .applications-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            padding: 2.5rem;
+            border-radius: 25px;
+            box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 18px 45px rgba(0,0,0,0.25);
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        .card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 1.2rem;
+            color: white;
+        }
+
+        .card p {
+            color: rgba(255, 255, 255, 0.95);
+            font-size: 1.15rem;
+            line-height: 1.6;
+        }
+
+        /* Как работают нейросети - прямоугольные плитки друг под другом */
+        .how-it-works-container {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin-top: 2rem;
+            max-width: 600px;
+            margin: 2rem auto 0 auto;
+        }
+
+        .step-card {
+            background: white;
+            padding: 1.8rem;
+            border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+        }
+
+        .step-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 35px rgba(0,0,0,0.2);
+        }
+
+        .step-number {
+            display: inline-block;
+            min-width: 45px;
+            height: 45px;
+            background: linear-gradient(120deg, #8a9bff 0%, #a07cff 100%);
+            color: white;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.3rem;
+            flex-shrink: 0;
+        }
+
+        .step-content {
+            flex: 1;
+        }
+
+        .step-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+            color: #2c3e50;
+        }
+
+        .step-card p {
+            font-size: 1.05rem;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Блок будущее - во всю ширину */
+        .future-full-width {
+            background: linear-gradient(120deg, #8a9bff 0%, #a07cff 100%);
+            color: white;
+            padding: 4.5rem 2rem;
+            margin: 4rem 0;
+        }
+
+        .future-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .future-content h2 {
+            font-size: 2.9rem;
+            margin-bottom: 2.5rem;
+            font-weight: 700;
+        }
+
+        .future-content p {
+            font-size: 1.35rem;
+            margin-bottom: 1.8rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.7;
+        }
+
+        /* Блок сегодня */
+        .today-section {
+            background: white;
+            padding: 3.5rem;
+            border-radius: 25px;
+            box-shadow: 0 12px 35px rgba(0,0,0,0.12);
+            margin-top: 2.5rem;
+            text-align: center;
+        }
+
+        .today-section h3 {
+            font-size: 2.1rem;
+            color: #2c3e50;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .today-section p {
+            font-size: 1.25rem;
+            margin-bottom: 1.5rem;
+            text-align: justify;
+            line-height: 1.7;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .today-cta {
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .today-cta-text {
+            font-size: 1.4rem;
+            color: #4a5568;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+
+        .explore-button {
+            display: inline-block;
+            background: linear-gradient(120deg, #ee6f07 0%, #e69e04 100%);
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: 600;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 8px 25px rgba(138, 155, 255, 0.4);
+        }
+
+        .explore-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(138, 155, 255, 0.6);
+        }
+
+        /* Что такое нейросети сегодня - три плитки */
+        .what-are-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .info-card {
+            background: linear-gradient(135deg, #8a9bff 0%, #a07cff 100%);
+            color: white;
+            padding: 2.5rem;
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .info-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        }
+
+        .info-card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .info-card p {
+            font-size: 1.15rem;
+            opacity: 0.95;
+            line-height: 1.6;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2.5rem;
+            background: linear-gradient(120deg, #2c3e50 0%, #1a1a2e 100%);
+            color: white;
+            margin-top: 4rem;
+            border-radius: 30px 30px 0 0;
+        }
+
+        @media (max-width: 768px) {
+            .nav-container {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .section-title {
+                font-size: 2.1rem;
+            }
+            
+            .applications-content h2,
+            .future-content h2 {
+                font-size: 2.3rem;
+            }
+            
+            .applications-content h2 {
+                margin-bottom: 2.2rem;
+            }
+            
+            .future-content p,
+            .applications-grid {
+                font-size: 1.15rem;
+            }
+            
+            .card {
+                padding: 2rem;
+                border-radius: 20px;
+            }
+            
+            .today-section {
+                padding: 2.5rem;
+                border-radius: 20px;
+            }
+            
+            .info-card {
+                padding: 2rem;
+                border-radius: 20px;
+            }
+            
+            .today-cta-text {
+                font-size: 1.2rem;
+            }
+            
+            .explore-button {
+                padding: 0.8rem 2rem;
+                font-size: 1.1rem;
+            }
+            
+            .step-card {
+                padding: 1.5rem;
+            }
+        }
+    
